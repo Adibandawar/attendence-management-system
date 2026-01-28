@@ -1,17 +1,21 @@
 # Attendance Management System
 
 Monorepo containing:
+- backend/ — Spring Boot (Java 17) REST API with MySQL and JWT authentication
+- frontend/ — React (JavaScript) UI (Vite)
+- infra/ — Helm chart skeleton
+- .github/workflows/ — CI skeleton
 
-- **backend/** — Spring Boot (Java 17) REST API with MySQL and JWT-based security
-- **frontend/** — React + TypeScript UI (Vite)
-- **infra/** — Docker Compose, Helm chart, Kubernetes manifests
-- **.github/workflows/** — CI for build & test
+Local quick-start (backend):
+1) Configure MySQL and update .env.example -> .env or set env vars.
+2) Build and run backend:
+   cd backend
+   mvn -B package
+   java -jar target/*.jar
 
----
+Frontend:
+1) cd frontend
+2) npm install
+3) npm run dev
 
-## Quick Start (Local)
-
-1. Copy `.env.example` to `.env` and fill required values.
-2. Start services using Docker Compose:
-   ```bash
-   docker-compose up --build
+When ready, inspect the code and deploy or push to your GitHub repo.
